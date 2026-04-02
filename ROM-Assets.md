@@ -28,12 +28,11 @@ Assets in the Pokémon White 2 take on the following structure within the game's
 
 These files represent the gamedata transferred to other consoles using DS Download Play.
 
-**child_r_eng.srl** - Game dump of the software transferred for the "Memory Link" feature<sup>1</sup>.
+- **child_r_eng.srl** - Game dump of the software transferred for the "Memory Link" feature<sup>1</sup>.
 
-**child2_r_eng.srl** - Game dump of the software transferred for trading Pokémon between games<sup>1</sup>.
+- **child2_r_eng.srl** - Game dump of the software transferred for trading Pokémon between games<sup>1</sup>.
 
-**icon_ files** - There the icons for Pokémon Black and White 2. Likely transferred to other consoles during ds download play. 
-
+- **icon_ files** - There the icons for Pokémon Black and White 2. Likely transferred to other consoles during - ds download play. 
 
 ### dwc: # TO BE ADDED
 
